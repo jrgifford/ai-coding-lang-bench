@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "image": "minigit-bench:2026-12-04",
+  "versions": {
+    "pi": "1.8.0",
+    "subagents": "0.81.0",
+    "codex": "0.173.0",
+    "claude": "2.1.335"
+  },
+  "resources": {"cpus": 4, "memory": "8g", "pids": 512},
+  "phase_timeout": 1200,
+  "test_timeout": 120,
+  "configurations": [
+    {"id": "pi-astra", "harness": "pi", "model": "gpt-6.2-astra", "effort": "high", "subagents": true},
+    {"id": "pi-sol", "harness": "pi", "model": "gpt-6.2-sol", "effort": "high", "subagents": true},
+    {"id": "pi-luna", "harness": "pi", "model": "gpt-6-luna", "effort": "high", "subagents": true},
+    {"id": "codex-astra", "harness": "codex", "model": "gpt-6.2-astra", "effort": "high"},
+    {"id": "codex-sol", "harness": "codex", "model": "gpt-6.2-sol", "effort": "high"},
+    {"id": "codex-luna", "harness": "codex", "model": "gpt-6-luna", "effort": "high"},
+    {"id": "claude-fable", "harness": "claude", "model": "claude-fable-5-2", "effort": "high"},
+    {"id": "claude-sonnet", "harness": "claude", "model": "claude-sonnet-5-5", "effort": "high"},
+    {"id": "claude-opus", "harness": "claude", "model": "claude-opus-5-5", "effort": "high"}
+  ]
+}

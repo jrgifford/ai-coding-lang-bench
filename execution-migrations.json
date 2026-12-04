@@ -1,0 +1,22 @@
+{
+  "a9b7f28c28d0112189c5338a85ff45821ad34078cd00687b9e3ea0ade7a5b698": {
+    "reason": "serial-to-bounded-worker-pool-v1",
+    "target_runner_sha256": "31cc000a6072cfcd69dc4f6d0c1a5376ffe71a67875fb433379fe20a8f4b44c6",
+    "unchanged_files": {
+      "benchmark.rb": "fffd0901a440fedb74a2472bdf8cfa20b4a81af595cf02488fa0e816b251c099",
+      "benchmark-config.json": "038b800acb226f19b6b97f9c27d2efb4bc37a0d407b80f9538e7b8dc497f8e03",
+      "Dockerfile": "28cc0ffa5ea1344fd76bd528174b765891a3537e969ed03a78487f5fd5624b27",
+      "auth_proxy.py": "e304eb2508c350ef372585eac8852438fe47039899ff5847485f6554e54420c8",
+      "SPEC-v1.txt": "cee6af8fee3f80717809369f090c8e7915a063876d681c5316ae152233145061",
+      "SPEC-v2.txt": "519064772d1c08c28885d4e4441481c8a741c64059128018f3538996eda8bf81",
+      "test-v1.sh": "b7ae57d6ecfb30480f0d63a093b17069eead1dd3782ad38b18cf7d3a110f10e6",
+      "test-v2.sh": "f106bf7cd1686527af5ae87278b650c3eac659a7ce2e889f042a8abf7997824c",
+      "lib/bench/adapters.rb": "470f8a3b3a5e5ac7a5bc5372bc533a3a4839463fe20caa161e55308f115c1d79",
+      "lib/bench/config.rb": "eea589fc983dbc0628fd3b763c647ce88e99e639b878f5e2edabacc47bd74d4a",
+      "lib/bench/docker.rb": "de56275deccffef45301704a9453f36d852158280c8b5a5ece3510aa1690e1ba",
+      "lib/bench/process.rb": "52f5b8349303d514592b823d0a068158fefc30980be8dc6062641505b45a46ce",
+      "docker/metrics.rb": "0d66188eb47726de46394ae98c3fa5e3d0db93a9049e70e2b28e4aae9c3bb249",
+      "docker/socket_bridge.py": "72d7e5b55cb4e20c5d1ce0a0edb7f92cbb314f403fdfc620f3f6159c80f31de3"
+    }
+  }
+}

@@ -1,2 +1,7 @@
 generated/
 logs/
+results/runs/
+results/evaluations/
+.pi/subagents/
+__pycache__/
+*.pyc

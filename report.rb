@@ -6,15 +6,21 @@
 #
 
 require 'json'
+require 'optparse'
 
 BASE_DIR    = File.expand_path(__dir__)
-RESULTS_DIR = File.join(BASE_DIR, 'results')
+options = {}
+OptionParser.new do |parser|
+  parser.banner = 'Usage: ruby report.rb [--results-dir PATH]'
+  parser.on('--results-dir PATH', 'Read results.json + meta.json and write report.md in PATH') do |path|
+    options[:results_dir] = path
+  end
+end.parse!
+abort 'Unexpected arguments; use --results-dir PATH' unless ARGV.empty?
+RESULTS_DIR = options[:results_dir] ? File.expand_path(options[:results_dir]) : File.join(BASE_DIR, 'results')
 
 results = JSON.parse(File.read(File.join(RESULTS_DIR, 'results.json')))
 meta    = JSON.parse(File.read(File.join(RESULTS_DIR, 'meta.json')))
-
-languages = results.map { |r| r['language'] }.uniq
-versions  = meta['versions'] || {}
 
 def fmt(n)
   n.to_s.reverse.gsub(/(\d{3})(?=\d)/, '\1,').reverse
@@ -36,6 +42,158 @@ def total_tokens(cd)
   (cd['input_tokens'] || 0) + (cd['output_tokens'] || 0) +
     (cd['cache_creation_tokens'] || 0) + (cd['cache_read_tokens'] || 0)
 end
+
+# Campaign summaries use latest completed attempts only; retries remain visible below.
+module CampaignReport
+  EXPECTED_TESTS = { 'v1' => 11, 'v2' => 30 }.freeze # test-v1.sh and test-v2.sh
+
+  def self.cell(value)
+    value.nil? ? 'unknown' : value.to_s.gsub('|', '\\|').gsub(/\r?\n/, ' ')
+  end
+
+  def self.row(values)
+    '| ' + values.map { |value| cell(value) }.join(' | ') + ' |'
+  end
+
+  def self.table(report, headers)
+    report << row(headers)
+    report << row(headers.map { '---' })
+  end
+
+  def self.mean(values, precision = 1)
+    return 'unknown' if values.empty?
+
+    format("%.#{precision}f", values.sum / values.size.to_f)
+  end
+
+  def self.cost(value)
+    value.is_a?(Numeric) ? format('$%.4f', value) : 'unknown'
+  end
+
+  def self.valid_pass?(phase, name)
+    tests = phase['tests'] || {}
+    phase['status'] == 'completed' && phase['agent_success'] == true && tests['success'] == true &&
+      tests['total'] == EXPECTED_TESTS.fetch(name) && tests['passed'] == EXPECTED_TESTS.fetch(name) &&
+      tests['failed'] == 0
+  end
+
+  def self.generate(results, meta)
+    profile = lambda do |record|
+      record['execution_profile'] || begin
+        jobs = (record['phases'] || {}).values.map { |phase| phase.fetch('generation_jobs', 1) }.uniq.sort
+        "jobs=#{jobs.empty? ? 1 : jobs.join('+')}"
+      end
+    end
+    show_profile = results.any? { |record| profile.call(record) != 'jobs=1' }
+    groups = results.group_by { |record| [record['configuration'], record['language'], profile.call(record)] }
+    # A configuration ID must not hide conflicting harness/model/effort identities.
+    results.group_by { |record| record['configuration'] }.each do |id, records|
+      identities = records.map { |record| record.values_at('harness', 'model', 'effort') }.uniq
+      abort "Configuration #{id.inspect} has conflicting harness/model/effort identities" if identities.size > 1
+    end
+
+    report = ['# Coding Agent Language Benchmark Campaign Report', '', '## Environment']
+    %w[schema_version id created_at image_id trials].each { |key| report << "- #{key}: #{cell(meta[key])}" }
+    %w[cli_versions configurations protocol execution_epochs protocol_history].each do |key|
+      report << "- #{key}: #{cell(meta[key].nil? ? nil : JSON.generate(meta[key]))}"
+    end
+    report << '' << '## Language Versions'
+    table(report, ['Language', 'Version'])
+    results.map { |record| record['language'] }.uniq.each do |language|
+      report << row([language, (meta['versions'] || {})[language]])
+    end
+    report << '' << '## Summary Rules'
+    report << '- Groups are configuration + language + execution policy; harness, exact model, and effort are shown explicitly.'
+    report << '- jobs=N is the worker-pool limit, not a promise that N trials were busy at every instant. Serial and parallel timing samples are not pooled. jobs=1+5 identifies a paired trial spanning the handoff; raw phase policies are shown below.' if show_profile
+    report << '- Counts use recorded trial rows. Missing phases are counted; entirely absent trial rows are not inferred.'
+    report << '- Generation means use latest status=completed phases only (including unsuccessful agents); missing, running, quota, error, and other incomplete phases are excluded. Numeric means omit unknown measurements.'
+    report << '- A valid pass requires agent_success, tests.success, zero failed tests, and all expected tests passed: v1=11, v2=30. Completed means the attempt finished, not that it passed.'
+    report << '- Token means use completed phases with usage_complete=true and known values. Usage complete counts are over completed phases.'
+    report << '- Cost is reported/estimated API-equivalent USD, NOT a subscription bill. Cost means use known costs of completed phases only; unknown cost is never zero. Prior attempts are not included in means or costs.'
+    report << '' << '## Results Summary'
+    table(report, ['Configuration', 'Harness', 'Model', 'Effort', 'Language', 'Phase', 'Completed/Trials',
+                   'Valid Pass/Trials', 'Completed Failures', 'Agent Failures', 'Missing', 'Running', 'Quota',
+                   'Error', 'Other Incomplete', 'Mean Seconds', 'Mean LOC', 'Usage Complete/Completed',
+                   'Mean API-equivalent Cost', 'Known Cost/Completed'])
+    groups.each do |(configuration, language, execution_profile), records|
+      configuration = "#{configuration} [#{execution_profile}]" if show_profile
+      identity = records.first.values_at('harness', 'model', 'effort')
+      EXPECTED_TESTS.each_key do |name|
+        phases = records.map { |record| (record['phases'] || {})[name] || {} }
+        completed = phases.select { |phase| phase['status'] == 'completed' }
+        passed = completed.count { |phase| valid_pass?(phase, name) }
+        costs = completed.filter_map { |phase| (phase['usage'] || {})['cost_usd'] }.select { |value| value.is_a?(Numeric) }
+        known_statuses = %w[completed running quota error]
+        report << row([configuration, *identity, language, name, "#{completed.size}/#{records.size}",
+                       "#{passed}/#{records.size}", completed.size - passed,
+                       completed.count { |phase| phase['agent_success'] == false },
+                       phases.count { |phase| phase['status'].nil? },
+                       *%w[running quota error].map { |status| phases.count { |phase| phase['status'] == status } },
+                       phases.count { |phase| phase['status'] && !known_statuses.include?(phase['status']) },
+                       mean(completed.map { |phase| phase['elapsed_seconds'] }.grep(Numeric)),
+                       mean(completed.map { |phase| phase['loc'] }.grep(Numeric)),
+                       "#{completed.count { |phase| phase['usage_complete'] == true }}/#{completed.size}",
+                       costs.empty? ? 'unknown' : cost(costs.sum / costs.size.to_f), "#{costs.size}/#{completed.size}"])
+      end
+    end
+    report << '' << '## Token Summary'
+    token_fields = %w[input_tokens output_tokens cache_creation_tokens cache_read_tokens total_tokens]
+    table(report, ['Configuration', 'Harness', 'Model', 'Effort', 'Language', 'Phase', 'Usage Complete/Completed',
+                   'Mean Input', 'Mean Output', 'Mean Cache Create', 'Mean Cache Read', 'Mean Total'])
+    groups.each do |(configuration, language, execution_profile), records|
+      configuration = "#{configuration} [#{execution_profile}]" if show_profile
+      EXPECTED_TESTS.each_key do |name|
+        completed = records.filter_map { |record| (record['phases'] || {})[name] }.select { |phase| phase['status'] == 'completed' }
+        usages = completed.select { |phase| phase['usage_complete'] == true }.map { |phase| phase['usage'] || {} }
+        report << row([configuration, *records.first.values_at('harness', 'model', 'effort'), language, name,
+                       "#{usages.size}/#{completed.size}",
+                       *token_fields.map { |field| mean(usages.map { |usage| usage[field] }.grep(Numeric)) }])
+      end
+    end
+    report << '' << '## Raw Phases'
+    table(report, ['Configuration', 'Harness', 'Model', 'Effort', 'Language', 'Trial', 'Phase', 'Status',
+                   'Retries', 'Agent Success', 'Exit Code', 'Seconds', 'LOC', 'Tests Passed/Total',
+                   'Tests Failed', 'Tests Success', 'Valid Pass', 'Usage Complete', 'Input', 'Output',
+                   'Cache Create', 'Cache Read', 'Total Tokens', 'API-equivalent Cost'])
+    results.each do |record|
+      EXPECTED_TESTS.each_key do |name|
+        phase = (record['phases'] || {})[name] || {}
+        tests = phase['tests'] || {}
+        usage = phase['usage'] || {}
+        report << row([*record.values_at('configuration', 'harness', 'model', 'effort', 'language', 'trial'),
+                       name, phase['status'] || 'missing', (phase['attempts'] || []).size,
+                       *phase.values_at('agent_success', 'exit_code', 'elapsed_seconds', 'loc'),
+                       "#{cell(tests['passed'])}/#{cell(tests['total'])}", tests['failed'], tests['success'],
+                       valid_pass?(phase, name), phase['usage_complete'],
+                       *token_fields.map { |field| usage[field] }, cost(usage['cost_usd'])])
+      end
+    end
+    if show_profile
+      report << '' << '## Execution Policy'
+      table(report, ['Configuration', 'Language', 'Trial', 'Phase', 'Worker Limit', 'Active Trials at Phase Start'])
+      results.each do |record|
+        EXPECTED_TESTS.each_key do |name|
+          phase = (record['phases'] || {})[name] || {}
+          report << row([record['configuration'], record['language'], record['trial'], name,
+            phase.empty? ? nil : phase.fetch('generation_jobs', 1), phase['active_trials_at_start']])
+        end
+      end
+    end
+    report << ''
+    report.join("\n") + "\n"
+  end
+end
+
+if meta['schema_version'] == 2 || results.any? { |record| record.key?('configuration') || record.key?('phases') }
+  text = CampaignReport.generate(results, meta)
+  report_path = File.join(RESULTS_DIR, 'report.md')
+  File.write(report_path, text)
+  puts "Report written to: #{report_path}\n\n#{text}"
+  exit
+end
+
+languages = results.map { |r| r['language'] }.uniq
+versions  = meta['versions'] || {}
 
 # ---------------------------------------------------------------------------
 report = []

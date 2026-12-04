@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!SPEC-v1.txt
+!SPEC-v2.txt
+!test-v1.sh
+!test-v2.sh
+!docker/
+!docker/**
