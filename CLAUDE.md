@@ -2,7 +2,15 @@
 
 ## Overview
 
-Benchmark that has Claude Code (Opus) implement "MiniGit" (a minimal git clone) in multiple languages, comparing generation time, LOC, token usage, and pass rate.
+The current runner compares Pi + subagents, Codex CLI, and Claude Code implementing MiniGit across 15 language configurations. Each paired v1→v2 trial runs in a credential-free Docker container; a credential-free relay connects over a Unix socket to the host OAuth proxy. See `docs/benchmark.md` for the current protocol and `benchmark-config.json` for pinned models/CLI versions.
+
+Implementation lives in `lib/bench/`; `auth_proxy.py` is host-only; `docker/` contains container helpers. Never copy provider credentials into the image, build context, trial containers, or result artifacts. New campaigns live in ignored `results/runs/RUN_ID/` and must not be pooled with historical `results/results.json`. Campaign reports use `ruby report.rb --results-dir results/runs/RUN_ID`. Build/check first with `ruby benchmark.rb --build` and `ruby benchmark.rb --check`; these make no inference calls. Unit tests are in `tests/`.
+
+Generation defaults to a bounded five-worker paired-trial pool (`--jobs 1` for serial); v1→v2 is sequential inside each worker. Checkpoints must remain synchronized, and phase concurrency/execution epochs must be retained so serial and parallel timings are not silently pooled. Never bypass a protocol digest mismatch; `execution-migrations.json` documents one narrowly verified scheduler-only migration.
+
+`evaluate.rb` and `lib/evaluation/` implement a separate, model-free correctness/repeatability stage (see `docs/evaluation.md`). Do not modify frozen generated code or make inference calls during evaluation. Keep original suites/specs unchanged; execute untrusted archives only in credential-free offline containers. Evaluations live in ignored `results/evaluations/`. Do not change generation protocol files while a campaign is active without an explicitly authorized checkpoint/handoff.
+
+The original benchmark below used Claude Code (Opus), comparing generation time, LOC, token usage, and pass rate. The original directory layout/workflow describes historical data, not the new Docker runner.
 
 ## Repository Structure
 

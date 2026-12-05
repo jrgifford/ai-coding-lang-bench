@@ -1,6 +1,10 @@
 # Which Programming Language Is Best for AI Coding Agents?
 
-A quantitative benchmark comparing how efficiently [Claude Code](https://docs.anthropic.com/en/docs/claude-code) generates code across 13 programming languages.
+A quantitative benchmark comparing coding-agent performance across 15 programming-language configurations.
+
+The current runner compares **Pi + subagents**, **Codex CLI**, and **Claude Code** with explicitly pinned models. Each paired v1→v2 trial runs in a fresh, credential-free Docker container. A host-side OAuth proxy injects subscription credentials outside the containers. See [the current benchmark protocol](docs/benchmark.md) for setup, isolation, checkpointing, and limitations.
+
+**The findings and figures below are historical Claude Code/Opus 4.6 results.** See the [results index](results/README.md) for published multi-harness generation and frozen-code evaluation snapshots, kept separate from the historical results.
 
 For a detailed discussion, see the blog post: [Which Programming Language Is Best for Claude Code?](https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a) / [日本語版](https://zenn.dev/mametter/articles/3e8580ec034201)
 
@@ -125,13 +129,25 @@ For real projects, framework availability matters — and if runtime speed is es
 ## Reproducing
 
 ```bash
-ruby benchmark.rb                           # Run all languages × 3 trials
-ruby benchmark.rb --lang python --trials 1  # Single language quick test
+ruby benchmark.rb --build                    # Build pinned CLIs + all toolchains
+ruby benchmark.rb --check                    # Validate image; no inference calls
+ruby benchmark.rb --dry-run                  # Preview 9 configurations × 15 languages × 3 trials
+ruby benchmark.rb --configs pi-sol --lang python --trials 1  # Small live pilot
+ruby benchmark.rb --jobs 5                  # Full 810-phase campaign; five paired trials at a time
+ruby benchmark.rb --resume results/runs/RUN_ID --jobs 5
+ruby report.rb --results-dir results/runs/RUN_ID
+
+# Separate model-free correctness/repeatability stage, after generation stops:
+ruby evaluate.rb --campaign results/runs/RUN_ID --dry-run
+ruby evaluate.rb --campaign results/runs/RUN_ID --jobs 5
+ruby evaluate.rb --resume results/evaluations/EVALUATION_ID
+
+# Historical results only:
 ruby report.rb                              # Generate results/report.md
-python3 plot.py                             # Generate figures/*.png
+python3 plot.py                             # Generate historical figures/*.png
 ```
 
-Requirements: Ruby, Claude Code CLI (`claude`), and the target language toolchains.
+Host requirements: Ruby, Python 3.10+, Docker Engine, and the already-authenticated Pi/Codex/Claude Code CLIs. The image supplies the language toolchains. Provider credentials stay on the host. See [docs/benchmark.md](docs/benchmark.md). The separate [frozen-code evaluator](docs/evaluation.md) repeats the public suites and shared seeded scenarios without model calls or generated-code repairs; it measures correctness and repeatability, not program runtime performance.
 
 ### Repository Structure
 

@@ -13,20 +13,21 @@ import json
 import sys
 from pathlib import Path
 
-import matplotlib.pyplot as plt
-import matplotlib.ticker as ticker
-import numpy as np
-import pandas as pd
+# Plot dependencies are loaded only after checking the input schema.
+def configure_plotting():
+    global plt, ticker, np
+    import matplotlib.pyplot as plt
+    import matplotlib.ticker as ticker
+    import numpy as np
 
-# ── Style ──────────────────────────────────────────────────────────────────
+    plt.rcParams.update({
+        "figure.facecolor": "white",
+        "axes.facecolor": "white",
+        "axes.grid": True,
+        "grid.alpha": 0.3,
+        "font.size": 12,
+    })
 
-plt.rcParams.update({
-    "figure.facecolor": "white",
-    "axes.facecolor": "white",
-    "axes.grid": True,
-    "grid.alpha": 0.3,
-    "font.size": 12,
-})
 
 # Language groups with display order.
 # Each group is separated by a gap in the plot.
@@ -94,6 +95,20 @@ def load_results(path):
     """Load results.json and return a flat DataFrame."""
     with open(path) as f:
         raw = json.load(f)
+
+    meta_path = Path(path).with_name("meta.json")
+    meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
+    if meta.get("schema_version") == 2 or any(
+        "configuration" in r or "phases" in r for r in raw
+    ):
+        raise ValueError(
+            "Campaign/schema-v2 data is not supported by legacy plots: pooling "
+            "configurations, harnesses, or models would be misleading. "
+            f"Use ruby report.rb --results-dir {Path(path).parent} for a "
+            "configuration-separated report. No plots were generated."
+        )
+
+    import pandas as pd
 
     rows = []
     for r in raw:
@@ -273,8 +288,12 @@ def main():
     if not args.json.exists():
         sys.exit(f"Error: {args.json} not found")
 
+    try:
+        df = load_results(args.json)
+    except ValueError as error:
+        sys.exit(f"Error: {error}")
+    configure_plotting()
     args.outdir.mkdir(parents=True, exist_ok=True)
-    df = load_results(args.json)
 
     # ── Total ─────────────────────────────────────────────────────────────
     print("Generating total plots …")
