@@ -84,7 +84,7 @@
     }
   ],
   "billing_mode": "subscription",
-  "snapshot_status": "partial",
-  "completed_phases": 368,
+  "snapshot_status": "completed",
+  "completed_phases": 540,
   "planned_phases": 540
 }
