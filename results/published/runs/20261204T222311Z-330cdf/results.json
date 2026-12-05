@@ -12053,10 +12053,29 @@
         "attempts": []
       },
       "v2": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-05T02:34:22Z",
         "active_trials_at_start": 5,
         "generation_jobs": 5,
+        "elapsed_seconds": 114.837,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 331,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 144524,
+          "output_tokens": 4116,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 93312,
+          "total_tokens": 241952,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
         "attempts": [
           {
             "status": "error",
@@ -12195,10 +12214,36 @@
         "attempts": []
       },
       "v2": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-05T02:34:22Z",
         "active_trials_at_start": 5,
         "generation_jobs": 5,
+        "elapsed_seconds": 137.627,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 2,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-sol"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 69242,
+          "output_tokens": 5222,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 74464,
+          "cost_usd": 0.19070399999999998
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
         "attempts": []
       }
     }
@@ -12239,10 +12284,29 @@
         "attempts": []
       },
       "v2": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-05T02:34:22Z",
         "active_trials_at_start": 5,
         "generation_jobs": 5,
+        "elapsed_seconds": 130.09,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 510,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 136455,
+          "output_tokens": 5023,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 103680,
+          "total_tokens": 245158,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
         "attempts": []
       }
     }
@@ -12291,10 +12355,36 @@
         "attempts": []
       },
       "v2": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-05T02:35:37Z",
         "active_trials_at_start": 5,
         "generation_jobs": 5,
+        "elapsed_seconds": 109.26,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 254,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-sol"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 59777,
+          "output_tokens": 4620,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 64397,
+          "cost_usd": 0.165754
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
         "attempts": []
       }
     }
@@ -12310,10 +12400,69 @@
     "subagents": true,
     "phases": {
       "v1": {
-        "status": "running",
+        "status": "completed",
         "started_at": "2026-12-05T02:36:17Z",
         "active_trials_at_start": 5,
         "generation_jobs": 5,
+        "elapsed_seconds": 80.992,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 117,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 53668,
+          "output_tokens": 2532,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 5248,
+          "total_tokens": 61448,
+          "cost_usd": 0.006685280000000001
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:37:40Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 91.59,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 237,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 89293,
+          "output_tokens": 3677,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 2688,
+          "total_tokens": 95658,
+          "cost_usd": 0.010794680000000001
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
         "attempts": []
       }
     }
@@ -12327,7 +12476,74 @@
     "trial": 2,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:36:20Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 45.659,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 123,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 17743,
+          "output_tokens": 1896,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 19639,
+          "cost_usd": 0.0027223000000000004
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:37:07Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 77.168,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 220,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 46724,
+          "output_tokens": 3148,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 49872,
+          "cost_usd": 0.0062464
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-luna",
@@ -12338,7 +12554,74 @@
     "trial": 2,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:36:33Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 69.757,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 135,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 37321,
+          "output_tokens": 2651,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 39972,
+          "cost_usd": 0.0050576
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:37:45Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 80.506,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 143,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 48171,
+          "output_tokens": 3139,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 1152,
+          "total_tokens": 52462,
+          "cost_usd": 0.00639812
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-astra",
@@ -12349,7 +12632,74 @@
     "trial": 2,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:36:44Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 55.937,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 113,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-astra"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 29105,
+          "output_tokens": 1869,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 30974,
+          "cost_usd": 0.3076
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:37:41Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 107.047,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 209,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-astra"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 106483,
+          "output_tokens": 3602,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 110085,
+          "cost_usd": 0.9959439999999999
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "codex-sol",
@@ -12359,7 +12709,46 @@
     "language": "java",
     "trial": 3,
     "execution_profile": "jobs=5",
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:37:28Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 205.614,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 255,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 73448,
+          "output_tokens": 9424,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 82944,
+          "total_tokens": 165816,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "error",
+        "started_at": "2026-12-05T02:40:56Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 141.255,
+        "agent_success": false,
+        "exit_code": 137,
+        "usage_complete": false,
+        "usage": null,
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "codex-luna",
@@ -12369,7 +12758,60 @@
     "language": "java",
     "trial": 3,
     "execution_profile": "jobs=5",
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:38:27Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 76.255,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 158,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 43148,
+          "output_tokens": 3354,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 35328,
+          "total_tokens": 81830,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:39:44Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 113.225,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 272,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 99515,
+          "output_tokens": 5080,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 92544,
+          "total_tokens": 197139,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-luna",
@@ -12380,7 +12822,74 @@
     "trial": 3,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:39:09Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 65.99,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 113,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 36696,
+          "output_tokens": 2347,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 39043,
+          "cost_usd": 0.0048431
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:40:16Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 78.108,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 181,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6-luna"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 47702,
+          "output_tokens": 3376,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 2560,
+          "total_tokens": 53638,
+          "cost_usd": 0.0064838000000000005
+        },
+        "tests": {
+          "success": true,
+          "passed": 30,
+          "failed": 0,
+          "total": 30
+        },
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "codex-sol",
@@ -12390,7 +12899,46 @@
     "language": "go",
     "trial": 3,
     "execution_profile": "jobs=5",
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:39:16Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 177.488,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 287,
+        "usage_complete": true,
+        "usage": {
+          "input_tokens": 55644,
+          "output_tokens": 7891,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 82944,
+          "total_tokens": 146479,
+          "cost_usd": null
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "error",
+        "started_at": "2026-12-05T02:42:14Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 63.232,
+        "agent_success": false,
+        "exit_code": 137,
+        "usage_complete": false,
+        "usage": null,
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-sol",
@@ -12401,7 +12949,53 @@
     "trial": 3,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:39:30Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 117.352,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 225,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-sol"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 39541,
+          "output_tokens": 5238,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "total_tokens": 44779,
+          "cost_usd": 0.131462
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "error",
+        "started_at": "2026-12-05T02:41:29Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 107.939,
+        "agent_success": false,
+        "exit_code": 137,
+        "usage_complete": false,
+        "usage": null,
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-sol",
@@ -12412,7 +13006,53 @@
     "trial": 3,
     "execution_profile": "jobs=5",
     "subagents": true,
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "completed",
+        "started_at": "2026-12-05T02:41:37Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 76.284,
+        "agent_success": true,
+        "exit_code": 0,
+        "loc": 102,
+        "usage_complete": true,
+        "actual_models": [
+          "gpt-6.2-sol"
+        ],
+        "actual_efforts": [
+          "high"
+        ],
+        "accounting_errors": [],
+        "usage": {
+          "input_tokens": 19437,
+          "output_tokens": 3019,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 5632,
+          "total_tokens": 28088,
+          "cost_usd": 0.0696272
+        },
+        "tests": {
+          "success": true,
+          "passed": 11,
+          "failed": 0,
+          "total": 11
+        },
+        "attempts": []
+      },
+      "v2": {
+        "status": "error",
+        "started_at": "2026-12-05T02:42:55Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 22.323,
+        "agent_success": false,
+        "exit_code": 137,
+        "usage_complete": false,
+        "usage": null,
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "codex-sol",
@@ -12422,7 +13062,20 @@
     "language": "javascript",
     "trial": 3,
     "execution_profile": "jobs=5",
-    "phases": {}
+    "phases": {
+      "v1": {
+        "status": "error",
+        "started_at": "2026-12-05T02:41:40Z",
+        "active_trials_at_start": 5,
+        "generation_jobs": 5,
+        "elapsed_seconds": 97.341,
+        "agent_success": false,
+        "exit_code": 137,
+        "usage_complete": false,
+        "usage": null,
+        "attempts": []
+      }
+    }
   },
   {
     "configuration": "pi-luna",

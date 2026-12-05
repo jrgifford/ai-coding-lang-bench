@@ -1,6 +1,6 @@
 # Coding Agent Language Benchmark Campaign Report
 
-Published snapshot: **partial** (348/540 phases complete). Raw logs, generated artifacts, and machine-local paths are not included.
+Published snapshot: **partial** (368/540 phases complete). Raw logs, generated artifacts, and machine-local paths are not included.
 
 ## Environment
 - schema_version: 2
@@ -48,15 +48,15 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | perl | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 80.0 | 133.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | perl | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 120.4 | 242.5 | 2/2 | unknown | 0/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 76.6 | 134.0 | 2/2 | $0.0955 | 2/2 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v2 | 1/3 | 1/3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 144.3 | 251.0 | 1/1 | $0.1981 | 1/1 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 126.8 | 252.5 | 2/2 | $0.1819 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | go | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 74.8 | 205.5 | 2/2 | $0.2730 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 135.7 | 431.0 | 2/2 | $0.8972 | 2/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | c | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 181.8 | 346.0 | 2/2 | $0.1909 | 2/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | c | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 225.2 | 618.5 | 2/2 | $0.3804 | 2/2 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v1 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 54.9 | 136.0 | 1/1 | $0.0029 | 1/1 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v2 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 63.0 | 235.0 | 1/1 | $0.0045 | 1/1 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 71.5 | 106.5 | 2/2 | $0.0833 | 2/2 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 97.7 | 200.5 | 2/2 | $0.1295 | 2/2 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 50.3 | 129.5 | 2/2 | $0.0028 | 2/2 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 70.1 | 227.5 | 2/2 | $0.0054 | 2/2 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 73.1 | 105.0 | 3/3 | $0.0787 | 3/3 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v2 | 2/3 | 2/3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 97.7 | 200.5 | 2/2 | $0.1295 | 2/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | python | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 85.1 | 128.5 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | python | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 80.1 | 219.0 | 2/2 | unknown | 0/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | python/mypy | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 65.4 | 113.0 | 2/2 | $0.3122 | 2/2 |
@@ -67,8 +67,8 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | haskell | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 91.0 | 190.5 | 2/2 | $0.0093 | 2/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | rust | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 254.8 | 266.5 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | rust | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 227.7 | 465.5 | 2/2 | unknown | 0/2 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v1 | 1/3 | 1/3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 69.1 | 139.0 | 1/1 | $0.0047 | 1/1 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v2 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 96.2 | 250.0 | 1/1 | $0.0105 | 1/1 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 75.0 | 128.0 | 2/2 | $0.0057 | 2/2 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 93.9 | 243.5 | 2/2 | $0.0107 | 2/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | haskell | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 191.8 | 167.5 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | haskell | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 164.1 | 263.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | ruby | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 51.4 | 116.5 | 2/2 | unknown | 0/2 |
@@ -100,7 +100,7 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby/steep | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 81.5 | 126.5 | 2/2 | $0.4282 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby/steep | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 161.5 | 260.0 | 2/2 | $1.2655 | 2/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 90.1 | 196.5 | 2/2 | unknown | 0/2 |
-| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v2 | 1/3 | 1/3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 153.8 | 331.0 | 1/1 | unknown | 0/1 |
+| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 134.3 | 331.0 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | scheme | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 117.5 | 129.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | scheme | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 165.6 | 234.5 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | typescript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 70.1 | 129.5 | 2/2 | unknown | 0/2 |
@@ -145,14 +145,14 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | rust | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 235.1 | 356.5 | 2/2 | $0.5400 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | python/mypy | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 71.7 | 134.5 | 2/2 | $0.0051 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | python/mypy | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 83.2 | 258.0 | 2/2 | $0.0066 | 2/2 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 117.0 | 233.5 | 2/2 | $0.1341 | 2/2 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 248.7 | 446.5 | 2/2 | $0.5547 | 2/2 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 117.1 | 230.7 | 3/3 | $0.1332 | 3/3 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 248.7 | 446.5 | 2/2 | $0.5547 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 43.7 | 90.0 | 2/2 | $0.0028 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 65.2 | 172.5 | 2/2 | $0.0057 | 2/2 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 204.0 | 256.5 | 2/2 | unknown | 0/2 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 230.9 | 419.5 | 2/2 | unknown | 0/2 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v1 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 73.9 | 140.0 | 1/1 | $0.0056 | 1/1 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v2 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 79.3 | 174.0 | 1/1 | $0.0070 | 1/1 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 204.5 | 256.0 | 3/3 | unknown | 0/3 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v2 | 2/3 | 2/3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 230.9 | 419.5 | 2/2 | unknown | 0/2 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 71.8 | 137.5 | 2/2 | $0.0053 | 2/2 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 79.9 | 158.5 | 2/2 | $0.0067 | 2/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | rust | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 105.0 | 207.5 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | rust | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 140.0 | 377.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | javascript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 55.4 | 120.5 | 2/2 | unknown | 0/2 |
@@ -178,19 +178,19 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | lua | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 76.4 | 145.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | lua | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 79.9 | 262.0 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 91.7 | 275.0 | 2/2 | unknown | 0/2 |
-| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v2 | 1/3 | 1/3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 169.9 | 544.0 | 1/1 | unknown | 0/1 |
+| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 150.0 | 527.0 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | perl | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 81.1 | 147.0 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | perl | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 117.5 | 270.5 | 2/2 | unknown | 0/2 |
-| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 85.8 | 167.0 | 2/2 | unknown | 0/2 |
-| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 102.3 | 257.0 | 2/2 | unknown | 0/2 |
+| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 82.6 | 164.0 | 3/3 | unknown | 0/3 |
+| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v2 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 105.9 | 262.0 | 3/3 | unknown | 0/3 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | rust | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 87.1 | 151.5 | 2/2 | $0.3200 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | rust | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 127.4 | 288.0 | 2/2 | $0.6592 | 2/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | ruby | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 135.5 | 137.5 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | ruby | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 180.3 | 243.5 | 2/2 | unknown | 0/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | python | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 61.0 | 98.5 | 2/2 | $0.3040 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | python | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 91.9 | 193.0 | 2/2 | $0.5690 | 2/2 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 168.2 | 299.5 | 2/2 | unknown | 0/2 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 222.7 | 575.0 | 2/2 | unknown | 0/2 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 171.3 | 295.3 | 3/3 | unknown | 0/3 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v2 | 2/3 | 2/3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 222.7 | 575.0 | 2/2 | unknown | 0/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 52.2 | 93.5 | 2/2 | $0.2071 | 2/2 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 93.5 | 169.5 | 2/2 | $0.5323 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | javascript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 44.8 | 99.5 | 2/2 | $0.0028 | 2/2 |
@@ -199,7 +199,7 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | ruby/steep | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 111.2 | 256.5 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | haskell | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 95.2 | 149.5 | 2/2 | unknown | 0/2 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | haskell | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 124.3 | 245.0 | 2/2 | unknown | 0/2 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | javascript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 111.4 | 148.0 | 2/2 | unknown | 0/2 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | javascript | v1 | 2/3 | 2/3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 111.4 | 148.0 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | javascript | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 153.1 | 251.0 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | python/mypy | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 176.6 | 147.5 | 2/2 | unknown | 0/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | python/mypy | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 173.0 | 268.0 | 2/2 | unknown | 0/2 |
@@ -209,10 +209,10 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | lua | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 102.8 | 264.0 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | typescript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 92.4 | 190.5 | 2/2 | unknown | 0/2 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | typescript | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 108.4 | 354.5 | 2/2 | unknown | 0/2 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 55.0 | 101.5 | 2/2 | $0.0037 | 2/2 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 98.8 | 205.0 | 2/2 | $0.0076 | 2/2 |
-| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v1 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 62.4 | 103.0 | 1/1 | $0.3050 | 1/1 |
-| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v2 | 1/3 | 1/3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 86.3 | 201.0 | 1/1 | $0.6520 | 1/1 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v1 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 58.6 | 105.3 | 3/3 | $0.0041 | 3/3 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v2 | 3/3 | 3/3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 91.9 | 197.0 | 3/3 | $0.0072 | 3/3 |
+| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 59.2 | 108.0 | 2/2 | $0.3063 | 2/2 |
+| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 96.7 | 205.0 | 2/2 | $0.8240 | 2/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ocaml | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 89.3 | 138.5 | 2/2 | $0.1148 | 2/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ocaml | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 112.6 | 231.0 | 2/2 | $0.1717 | 2/2 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | scheme | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 247.2 | 200.5 | 2/2 | unknown | 0/2 |
@@ -224,7 +224,7 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | typescript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 80.1 | 105.5 | 2/2 | $0.0055 | 2/2 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | typescript | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 93.1 | 160.0 | 2/2 | $0.0077 | 2/2 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v1 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 94.2 | 60.5 | 2/2 | $0.1149 | 2/2 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v2 | 1/3 | 1/3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 135.9 | 227.0 | 1/1 | $0.1918 | 1/1 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v2 | 2/3 | 2/3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 136.8 | 114.5 | 2/2 | $0.1912 | 2/2 |
 
 ## Token Summary
 | Configuration | Harness | Model | Effort | Language | Phase | Usage Complete/Completed | Mean Input | Mean Output | Mean Cache Create | Mean Cache Read | Mean Total |
@@ -232,14 +232,14 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | perl | v1 | 2/2 | 47598.5 | 3489.0 | 0.0 | 55616.0 | 106703.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | perl | v2 | 2/2 | 119341.5 | 5214.0 | 0.0 | 114240.0 | 238795.5 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v1 | 2/2 | 31097.5 | 3333.5 | 0.0 | 0.0 | 34431.0 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v2 | 1/1 | 66032.0 | 6601.0 | 0.0 | 0.0 | 72633.0 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | lua | v2 | 2/2 | 62904.5 | 5610.5 | 0.0 | 0.0 | 68515.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | go | v1 | 2/2 | 21582.0 | 2480.0 | 0.0 | 2944.0 | 27006.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | go | v2 | 2/2 | 86632.0 | 4956.5 | 0.0 | 14656.0 | 106244.5 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | c | v1 | 2/2 | 54789.0 | 8129.5 | 0.0 | 640.0 | 63558.5 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | c | v2 | 2/2 | 136305.0 | 10784.0 | 0.0 | 0.0 | 147089.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v1 | 1/1 | 18339.0 | 2114.0 | 0.0 | 0.0 | 20453.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v2 | 1/1 | 30784.0 | 2920.0 | 0.0 | 0.0 | 33704.0 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v1 | 2/2 | 27411.0 | 2847.0 | 0.0 | 0.0 | 30258.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v1 | 2/2 | 18041.0 | 2005.0 | 0.0 | 0.0 | 20046.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | python | v2 | 2/2 | 38754.0 | 3034.0 | 0.0 | 0.0 | 41788.0 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v1 | 3/3 | 24753.0 | 2904.3 | 0.0 | 1877.3 | 29534.7 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ruby | v2 | 2/2 | 44331.5 | 4085.0 | 0.0 | 0.0 | 48416.5 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | python | v1 | 2/2 | 36189.0 | 2797.5 | 0.0 | 63552.0 | 102538.5 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | python | v2 | 2/2 | 53057.0 | 3016.0 | 0.0 | 52416.0 | 108489.0 |
@@ -251,8 +251,8 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | haskell | v2 | 2/2 | 73908.5 | 3456.0 | 0.0 | 16320.0 | 93684.5 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | rust | v1 | 2/2 | 84849.0 | 11780.5 | 0.0 | 106304.0 | 202933.5 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | rust | v2 | 2/2 | 174873.0 | 10269.0 | 0.0 | 114688.0 | 299830.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v1 | 1/1 | 35707.0 | 2011.0 | 0.0 | 8832.0 | 46550.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v2 | 1/1 | 87088.0 | 3294.0 | 0.0 | 18688.0 | 109070.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v1 | 2/2 | 44687.5 | 2271.5 | 0.0 | 7040.0 | 53999.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby/steep | v2 | 2/2 | 88190.5 | 3485.5 | 0.0 | 10688.0 | 102364.0 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | haskell | v1 | 2/2 | 81275.5 | 8657.0 | 0.0 | 93952.0 | 183884.5 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | haskell | v2 | 2/2 | 148615.5 | 7104.0 | 0.0 | 114048.0 | 269767.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | ruby | v1 | 2/2 | 20570.0 | 2037.0 | 0.0 | 26048.0 | 48655.0 |
@@ -284,7 +284,7 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby/steep | v1 | 2/2 | 40909.5 | 2491.0 | 0.0 | 3264.0 | 46664.5 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby/steep | v2 | 2/2 | 131767.5 | 5124.5 | 0.0 | 16064.0 | 152956.0 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v1 | 2/2 | 29992.5 | 3429.0 | 0.0 | 62848.0 | 96269.5 |
-| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v2 | 1/1 | 111435.0 | 5427.0 | 0.0 | 159488.0 | 276350.0 |
+| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | java | v2 | 2/2 | 127979.5 | 4771.5 | 0.0 | 126400.0 | 259151.0 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | scheme | v1 | 2/2 | 108487.5 | 5132.0 | 0.0 | 156800.0 | 270419.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | scheme | v2 | 2/2 | 184927.5 | 7531.0 | 0.0 | 235520.0 | 427978.5 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | typescript | v1 | 2/2 | 28597.0 | 2409.5 | 0.0 | 60672.0 | 91678.5 |
@@ -329,14 +329,14 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | rust | v2 | 2/2 | 214414.0 | 10961.0 | 0.0 | 15232.0 | 240607.0 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | python/mypy | v1 | 2/2 | 38340.5 | 2394.0 | 0.0 | 2752.0 | 43486.5 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | python/mypy | v2 | 2/2 | 47759.5 | 3560.5 | 0.0 | 576.0 | 51896.0 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v1 | 2/2 | 42984.5 | 4817.5 | 0.0 | 0.0 | 47802.0 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v1 | 3/3 | 41836.7 | 4957.7 | 0.0 | 0.0 | 46794.3 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | go | v2 | 2/2 | 222583.5 | 10957.5 | 0.0 | 0.0 | 233541.0 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby | v1 | 2/2 | 19573.5 | 1635.5 | 0.0 | 576.0 | 21785.0 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | ruby | v2 | 2/2 | 44379.0 | 2505.0 | 0.0 | 2816.0 | 49700.0 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v1 | 2/2 | 63085.5 | 9285.0 | 0.0 | 78400.0 | 150770.5 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v1 | 3/3 | 66539.7 | 9331.3 | 0.0 | 79914.7 | 155785.7 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | java | v2 | 2/2 | 162681.0 | 10441.0 | 0.0 | 116096.0 | 289218.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v1 | 1/1 | 41204.0 | 2809.0 | 0.0 | 11648.0 | 55661.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v2 | 1/1 | 54628.0 | 3032.0 | 0.0 | 0.0 | 57660.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v1 | 2/2 | 39262.5 | 2730.0 | 0.0 | 5824.0 | 47816.5 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | java | v2 | 2/2 | 51399.5 | 3085.5 | 0.0 | 576.0 | 55061.0 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | rust | v1 | 2/2 | 33046.5 | 3720.0 | 0.0 | 67392.0 | 104158.5 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | rust | v2 | 2/2 | 90378.5 | 5233.0 | 0.0 | 92736.0 | 188347.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | javascript | v1 | 2/2 | 21611.0 | 2450.5 | 0.0 | 40704.0 | 64765.5 |
@@ -362,18 +362,18 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | lua | v1 | 2/2 | 36492.0 | 3459.5 | 0.0 | 62976.0 | 102927.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | lua | v2 | 2/2 | 76528.5 | 3597.0 | 0.0 | 77952.0 | 158077.5 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v1 | 2/2 | 30436.5 | 3560.5 | 0.0 | 62848.0 | 96845.0 |
-| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v2 | 1/1 | 106440.0 | 6736.0 | 0.0 | 105600.0 | 218776.0 |
+| codex-astra [jobs=5] | codex | gpt-6.2-astra | high | go | v2 | 2/2 | 121447.5 | 5879.5 | 0.0 | 104640.0 | 231967.0 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | perl | v1 | 2/2 | 23569.0 | 2899.0 | 0.0 | 51840.0 | 78308.0 |
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | perl | v2 | 2/2 | 79159.5 | 4606.0 | 0.0 | 89472.0 | 173237.5 |
-| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v1 | 2/2 | 29806.5 | 3936.5 | 0.0 | 64000.0 | 97743.0 |
-| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v2 | 2/2 | 71480.5 | 4516.5 | 0.0 | 86080.0 | 162077.0 |
+| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v1 | 3/3 | 34253.7 | 3742.3 | 0.0 | 54442.7 | 92438.7 |
+| codex-luna [jobs=5] | codex | gpt-6-luna | high | java | v2 | 3/3 | 80825.3 | 4704.3 | 0.0 | 88234.7 | 173764.3 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | rust | v1 | 2/2 | 25476.0 | 2871.0 | 0.0 | 3328.0 | 31675.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | rust | v2 | 2/2 | 56801.5 | 4985.0 | 0.0 | 13504.0 | 75290.5 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | ruby | v1 | 2/2 | 50907.0 | 6044.0 | 0.0 | 72576.0 | 129527.0 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | ruby | v2 | 2/2 | 87370.0 | 7908.0 | 0.0 | 74496.0 | 169774.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | python | v1 | 2/2 | 27459.5 | 2094.5 | 0.0 | 1408.0 | 30962.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | python | v2 | 2/2 | 54163.5 | 3326.0 | 0.0 | 6656.0 | 64145.5 |
-| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v1 | 2/2 | 35263.5 | 7738.5 | 0.0 | 67200.0 | 110202.0 |
+| codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v1 | 3/3 | 42057.0 | 7789.3 | 0.0 | 72448.0 | 122294.3 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | go | v2 | 2/2 | 155851.5 | 10246.0 | 0.0 | 125632.0 | 291729.5 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby | v1 | 2/2 | 18271.5 | 1493.5 | 0.0 | 3072.0 | 22837.0 |
 | pi-astra [jobs=5] | pi | gpt-6.2-astra | high | ruby | v2 | 2/2 | 51212.5 | 3058.0 | 0.0 | 640.0 | 54910.5 |
@@ -393,10 +393,10 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-astra [jobs=5] | codex | gpt-6.2-astra | high | lua | v2 | 2/2 | 80655.0 | 3860.5 | 0.0 | 80256.0 | 164771.5 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | typescript | v1 | 2/2 | 49275.5 | 4045.5 | 0.0 | 84160.0 | 137481.0 |
 | codex-luna [jobs=5] | codex | gpt-6-luna | high | typescript | v2 | 2/2 | 88760.5 | 4936.5 | 0.0 | 96256.0 | 189953.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v1 | 2/2 | 26269.0 | 2075.0 | 0.0 | 0.0 | 28344.0 |
-| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v2 | 2/2 | 54825.0 | 4040.5 | 0.0 | 8960.0 | 67825.5 |
-| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v1 | 1/1 | 28634.0 | 1843.0 | 0.0 | 5504.0 | 35981.0 |
-| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v2 | 1/1 | 66541.0 | 2993.0 | 0.0 | 0.0 | 69534.0 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v1 | 3/3 | 29744.7 | 2165.7 | 0.0 | 0.0 | 31910.3 |
+| pi-luna [jobs=5] | pi | gpt-6-luna | high | rust | v2 | 3/3 | 52450.7 | 3819.0 | 0.0 | 6826.7 | 63096.3 |
+| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v1 | 2/2 | 28869.5 | 1856.0 | 0.0 | 2752.0 | 33477.5 |
+| pi-astra [jobs=5] | pi | gpt-6.2-astra | high | haskell | v2 | 2/2 | 86512.0 | 3297.5 | 0.0 | 0.0 | 89809.5 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ocaml | v1 | 2/2 | 38505.0 | 3775.0 | 0.0 | 640.0 | 42920.0 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | ocaml | v2 | 2/2 | 60785.5 | 5013.5 | 0.0 | 0.0 | 65799.0 |
 | codex-sol [jobs=5] | codex | gpt-6.2-sol | high | scheme | v1 | 2/2 | 123836.0 | 11232.5 | 0.0 | 146304.0 | 281372.5 |
@@ -408,7 +408,7 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | typescript | v1 | 2/2 | 41228.5 | 2705.0 | 0.0 | 2944.0 | 46877.5 |
 | pi-luna [jobs=5] | pi | gpt-6-luna | high | typescript | v2 | 2/2 | 59943.5 | 3267.0 | 0.0 | 5312.0 | 68522.5 |
 | pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v1 | 2/2 | 38619.0 | 3765.0 | 0.0 | 0.0 | 42384.0 |
-| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v2 | 1/1 | 67865.0 | 5591.0 | 0.0 | 1280.0 | 74736.0 |
+| pi-sol [jobs=5] | pi | gpt-6.2-sol | high | typescript | v2 | 2/2 | 68553.5 | 5406.5 | 0.0 | 640.0 | 74600.0 |
 
 ## Raw Phases
 | Configuration | Harness | Model | Effort | Language | Trial | Phase | Status | Retries | Agent Success | Exit Code | Seconds | LOC | Tests Passed/Total | Tests Failed | Tests Success | Valid Pass | Usage Complete | Input | Output | Cache Create | Cache Read | Total Tokens | API-equivalent Cost |
@@ -756,36 +756,36 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | codex-sol | codex | gpt-6.2-sol | high | python/mypy | 2 | v1 | completed | 0 | true | 0 | 176.518 | 145 | 11/11 | 0 | true | true | true | 88482 | 7686 | 0 | 104960 | 201128 | unknown |
 | codex-sol | codex | gpt-6.2-sol | high | python/mypy | 2 | v2 | completed | 0 | true | 0 | 199.143 | 277 | 30/30 | 0 | true | true | true | 203853 | 8789 | 0 | 139392 | 352034 | unknown |
 | codex-astra | codex | gpt-6.2-astra | high | java | 2 | v1 | completed | 0 | true | 0 | 87.985 | 208 | 11/11 | 0 | true | true | true | 22226 | 3467 | 0 | 51840 | 77533 | unknown |
-| codex-astra | codex | gpt-6.2-astra | high | java | 2 | v2 | running | 1 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
+| codex-astra | codex | gpt-6.2-astra | high | java | 2 | v2 | completed | 1 | true | 0 | 114.837 | 331 | 30/30 | 0 | true | true | true | 144524 | 4116 | 0 | 93312 | 241952 | unknown |
 | pi-sol | pi | gpt-6.2-sol | high | ruby/steep | 2 | v1 | completed | 0 | true | 0 | 112.764 | 151 | 11/11 | 0 | true | true | true | 77468 | 4109 | 0 | 0 | 81577 | $0.1960 |
 | pi-sol | pi | gpt-6.2-sol | high | ruby/steep | 2 | v2 | completed | 0 | true | 0 | 111.615 | 295 | 30/30 | 0 | true | true | true | 87344 | 4428 | 0 | 0 | 91772 | $0.2190 |
 | pi-sol | pi | gpt-6.2-sol | high | typescript | 2 | v1 | completed | 0 | true | 0 | 95.217 | 2 | 11/11 | 0 | true | true | true | 37515 | 3858 | 0 | 0 | 41373 | $0.1136 |
-| pi-sol | pi | gpt-6.2-sol | high | typescript | 2 | v2 | running | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
+| pi-sol | pi | gpt-6.2-sol | high | typescript | 2 | v2 | completed | 0 | true | 0 | 137.627 | 2 | 30/30 | 0 | true | true | true | 69242 | 5222 | 0 | 0 | 74464 | $0.1907 |
 | codex-astra | codex | gpt-6.2-astra | high | go | 2 | v1 | completed | 0 | true | 0 | 94.33 | 278 | 11/11 | 0 | true | true | true | 36253 | 3675 | 0 | 73856 | 113784 | unknown |
-| codex-astra | codex | gpt-6.2-astra | high | go | 2 | v2 | running | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
+| codex-astra | codex | gpt-6.2-astra | high | go | 2 | v2 | completed | 0 | true | 0 | 130.09 | 510 | 30/30 | 0 | true | true | true | 136455 | 5023 | 0 | 103680 | 245158 | unknown |
 | pi-sol | pi | gpt-6.2-sol | high | lua | 2 | v1 | completed | 0 | true | 0 | 73.86 | 134 | 11/11 | 0 | true | true | true | 30753 | 3210 | 0 | 0 | 33963 | $0.0936 |
-| pi-sol | pi | gpt-6.2-sol | high | lua | 2 | v2 | running | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | ruby/steep | 2 | v1 | running | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | ruby/steep | 2 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | python | 2 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | python | 2 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | java | 2 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | java | 2 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-astra | pi | gpt-6.2-astra | high | haskell | 2 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-astra | pi | gpt-6.2-astra | high | haskell | 2 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-sol | codex | gpt-6.2-sol | high | java | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-sol | codex | gpt-6.2-sol | high | java | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-luna | codex | gpt-6-luna | high | java | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-luna | codex | gpt-6-luna | high | java | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | rust | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-luna | pi | gpt-6-luna | high | rust | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-sol | codex | gpt-6.2-sol | high | go | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-sol | codex | gpt-6.2-sol | high | go | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-sol | pi | gpt-6.2-sol | high | go | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-sol | pi | gpt-6.2-sol | high | go | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-sol | pi | gpt-6.2-sol | high | ruby | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| pi-sol | pi | gpt-6.2-sol | high | ruby | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
-| codex-sol | codex | gpt-6.2-sol | high | javascript | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
+| pi-sol | pi | gpt-6.2-sol | high | lua | 2 | v2 | completed | 0 | true | 0 | 109.26 | 254 | 30/30 | 0 | true | true | true | 59777 | 4620 | 0 | 0 | 64397 | $0.1658 |
+| pi-luna | pi | gpt-6-luna | high | ruby/steep | 2 | v1 | completed | 0 | true | 0 | 80.992 | 117 | 11/11 | 0 | true | true | true | 53668 | 2532 | 0 | 5248 | 61448 | $0.0067 |
+| pi-luna | pi | gpt-6-luna | high | ruby/steep | 2 | v2 | completed | 0 | true | 0 | 91.59 | 237 | 30/30 | 0 | true | true | true | 89293 | 3677 | 0 | 2688 | 95658 | $0.0108 |
+| pi-luna | pi | gpt-6-luna | high | python | 2 | v1 | completed | 0 | true | 0 | 45.659 | 123 | 11/11 | 0 | true | true | true | 17743 | 1896 | 0 | 0 | 19639 | $0.0027 |
+| pi-luna | pi | gpt-6-luna | high | python | 2 | v2 | completed | 0 | true | 0 | 77.168 | 220 | 30/30 | 0 | true | true | true | 46724 | 3148 | 0 | 0 | 49872 | $0.0062 |
+| pi-luna | pi | gpt-6-luna | high | java | 2 | v1 | completed | 0 | true | 0 | 69.757 | 135 | 11/11 | 0 | true | true | true | 37321 | 2651 | 0 | 0 | 39972 | $0.0051 |
+| pi-luna | pi | gpt-6-luna | high | java | 2 | v2 | completed | 0 | true | 0 | 80.506 | 143 | 30/30 | 0 | true | true | true | 48171 | 3139 | 0 | 1152 | 52462 | $0.0064 |
+| pi-astra | pi | gpt-6.2-astra | high | haskell | 2 | v1 | completed | 0 | true | 0 | 55.937 | 113 | 11/11 | 0 | true | true | true | 29105 | 1869 | 0 | 0 | 30974 | $0.3076 |
+| pi-astra | pi | gpt-6.2-astra | high | haskell | 2 | v2 | completed | 0 | true | 0 | 107.047 | 209 | 30/30 | 0 | true | true | true | 106483 | 3602 | 0 | 0 | 110085 | $0.9959 |
+| codex-sol | codex | gpt-6.2-sol | high | java | 3 | v1 | completed | 0 | true | 0 | 205.614 | 255 | 11/11 | 0 | true | true | true | 73448 | 9424 | 0 | 82944 | 165816 | unknown |
+| codex-sol | codex | gpt-6.2-sol | high | java | 3 | v2 | error | 0 | false | 137 | 141.255 | unknown | unknown/unknown | unknown | unknown | false | false | unknown | unknown | unknown | unknown | unknown | unknown |
+| codex-luna | codex | gpt-6-luna | high | java | 3 | v1 | completed | 0 | true | 0 | 76.255 | 158 | 11/11 | 0 | true | true | true | 43148 | 3354 | 0 | 35328 | 81830 | unknown |
+| codex-luna | codex | gpt-6-luna | high | java | 3 | v2 | completed | 0 | true | 0 | 113.225 | 272 | 30/30 | 0 | true | true | true | 99515 | 5080 | 0 | 92544 | 197139 | unknown |
+| pi-luna | pi | gpt-6-luna | high | rust | 3 | v1 | completed | 0 | true | 0 | 65.99 | 113 | 11/11 | 0 | true | true | true | 36696 | 2347 | 0 | 0 | 39043 | $0.0048 |
+| pi-luna | pi | gpt-6-luna | high | rust | 3 | v2 | completed | 0 | true | 0 | 78.108 | 181 | 30/30 | 0 | true | true | true | 47702 | 3376 | 0 | 2560 | 53638 | $0.0065 |
+| codex-sol | codex | gpt-6.2-sol | high | go | 3 | v1 | completed | 0 | true | 0 | 177.488 | 287 | 11/11 | 0 | true | true | true | 55644 | 7891 | 0 | 82944 | 146479 | unknown |
+| codex-sol | codex | gpt-6.2-sol | high | go | 3 | v2 | error | 0 | false | 137 | 63.232 | unknown | unknown/unknown | unknown | unknown | false | false | unknown | unknown | unknown | unknown | unknown | unknown |
+| pi-sol | pi | gpt-6.2-sol | high | go | 3 | v1 | completed | 0 | true | 0 | 117.352 | 225 | 11/11 | 0 | true | true | true | 39541 | 5238 | 0 | 0 | 44779 | $0.1315 |
+| pi-sol | pi | gpt-6.2-sol | high | go | 3 | v2 | error | 0 | false | 137 | 107.939 | unknown | unknown/unknown | unknown | unknown | false | false | unknown | unknown | unknown | unknown | unknown | unknown |
+| pi-sol | pi | gpt-6.2-sol | high | ruby | 3 | v1 | completed | 0 | true | 0 | 76.284 | 102 | 11/11 | 0 | true | true | true | 19437 | 3019 | 0 | 5632 | 28088 | $0.0696 |
+| pi-sol | pi | gpt-6.2-sol | high | ruby | 3 | v2 | error | 0 | false | 137 | 22.323 | unknown | unknown/unknown | unknown | unknown | false | false | unknown | unknown | unknown | unknown | unknown | unknown |
+| codex-sol | codex | gpt-6.2-sol | high | javascript | 3 | v1 | error | 0 | false | 137 | 97.341 | unknown | unknown/unknown | unknown | unknown | false | false | unknown | unknown | unknown | unknown | unknown | unknown |
 | codex-sol | codex | gpt-6.2-sol | high | javascript | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
 | pi-luna | pi | gpt-6-luna | high | haskell | 3 | v1 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
 | pi-luna | pi | gpt-6-luna | high | haskell | 3 | v2 | missing | 0 | unknown | unknown | unknown | unknown | unknown/unknown | unknown | unknown | false | unknown | unknown | unknown | unknown | unknown | unknown | unknown |
@@ -1310,26 +1310,26 @@ Published snapshot: **partial** (348/540 phases complete). Raw logs, generated a
 | pi-sol | lua | 2 | v1 | 5 | 5 |
 | pi-sol | lua | 2 | v2 | 5 | 5 |
 | pi-luna | ruby/steep | 2 | v1 | 5 | 5 |
-| pi-luna | ruby/steep | 2 | v2 | unknown | unknown |
-| pi-luna | python | 2 | v1 | unknown | unknown |
-| pi-luna | python | 2 | v2 | unknown | unknown |
-| pi-luna | java | 2 | v1 | unknown | unknown |
-| pi-luna | java | 2 | v2 | unknown | unknown |
-| pi-astra | haskell | 2 | v1 | unknown | unknown |
-| pi-astra | haskell | 2 | v2 | unknown | unknown |
-| codex-sol | java | 3 | v1 | unknown | unknown |
-| codex-sol | java | 3 | v2 | unknown | unknown |
-| codex-luna | java | 3 | v1 | unknown | unknown |
-| codex-luna | java | 3 | v2 | unknown | unknown |
-| pi-luna | rust | 3 | v1 | unknown | unknown |
-| pi-luna | rust | 3 | v2 | unknown | unknown |
-| codex-sol | go | 3 | v1 | unknown | unknown |
-| codex-sol | go | 3 | v2 | unknown | unknown |
-| pi-sol | go | 3 | v1 | unknown | unknown |
-| pi-sol | go | 3 | v2 | unknown | unknown |
-| pi-sol | ruby | 3 | v1 | unknown | unknown |
-| pi-sol | ruby | 3 | v2 | unknown | unknown |
-| codex-sol | javascript | 3 | v1 | unknown | unknown |
+| pi-luna | ruby/steep | 2 | v2 | 5 | 5 |
+| pi-luna | python | 2 | v1 | 5 | 5 |
+| pi-luna | python | 2 | v2 | 5 | 5 |
+| pi-luna | java | 2 | v1 | 5 | 5 |
+| pi-luna | java | 2 | v2 | 5 | 5 |
+| pi-astra | haskell | 2 | v1 | 5 | 5 |
+| pi-astra | haskell | 2 | v2 | 5 | 5 |
+| codex-sol | java | 3 | v1 | 5 | 5 |
+| codex-sol | java | 3 | v2 | 5 | 5 |
+| codex-luna | java | 3 | v1 | 5 | 5 |
+| codex-luna | java | 3 | v2 | 5 | 5 |
+| pi-luna | rust | 3 | v1 | 5 | 5 |
+| pi-luna | rust | 3 | v2 | 5 | 5 |
+| codex-sol | go | 3 | v1 | 5 | 5 |
+| codex-sol | go | 3 | v2 | 5 | 5 |
+| pi-sol | go | 3 | v1 | 5 | 5 |
+| pi-sol | go | 3 | v2 | 5 | 5 |
+| pi-sol | ruby | 3 | v1 | 5 | 5 |
+| pi-sol | ruby | 3 | v2 | 5 | 5 |
+| codex-sol | javascript | 3 | v1 | 5 | 5 |
 | codex-sol | javascript | 3 | v2 | unknown | unknown |
 | pi-luna | haskell | 3 | v1 | unknown | unknown |
 | pi-luna | haskell | 3 | v2 | unknown | unknown |
