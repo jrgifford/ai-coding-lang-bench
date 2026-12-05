@@ -4,7 +4,7 @@ A quantitative benchmark comparing coding-agent performance across 15 programmin
 
 The current runner compares **Pi + subagents**, **Codex CLI**, and **Claude Code** with explicitly pinned models. Each paired v1→v2 trial runs in a fresh, credential-free Docker container. A host-side OAuth proxy injects subscription credentials outside the containers. See [the current benchmark protocol](docs/benchmark.md) for setup, isolation, checkpointing, and limitations.
 
-**The findings and figures below are historical Claude Code/Opus 4.6 results.** New campaigns are stored separately and are not pooled with those results.
+**The findings and figures below are historical Claude Code/Opus 4.6 results.** See the [results index](results/README.md) for published multi-harness generation and frozen-code evaluation snapshots, kept separate from the historical results.
 
 For a detailed discussion, see the blog post: [Which Programming Language Is Best for Claude Code?](https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a) / [日本語版](https://zenn.dev/mametter/articles/3e8580ec034201)
 

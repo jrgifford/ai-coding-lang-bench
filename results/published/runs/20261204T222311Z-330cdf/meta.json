@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "id": "20261204T222311Z-330cdf",
+  "created_at": "2026-12-04T22:23:11Z",
+  "image_id": "sha256:eceefcfe516001c8dd07653fba4e549a1c3766f5cad39a5b34f78c6b0b9f3b46",
+  "cli_versions": {
+    "pi": "1.8.0",
+    "codex": "codex-cli 0.173.0",
+    "claude": "2.1.335 (Claude Code)",
+    "subagents": "0.81.0"
+  },
+  "versions": {
+    "rust": "rustc 1.63.0",
+    "go": "go version go1.19.8 linux/amd64",
+    "c": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "typescript": "tsx v4.21.0",
+    "javascript": "v24.23.0",
+    "java": "openjdk 17.0.21.1 2026-11-17",
+    "perl": "v5.36.0",
+    "python": "Python 3.11.2",
+    "python/mypy": "mypy 1.19.0 (compiled: yes)",
+    "ruby": "ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]",
+    "ruby/steep": "1.10.0",
+    "lua": "Lua 5.4.4  Copyright (C) 1994-2022 Lua.org, PUC-Rio",
+    "scheme": "guile (GNU Guile) 3.0.8",
+    "ocaml": "The OCaml toplevel, version 4.13.1",
+    "haskell": "The Glorious Glasgow Haskell Compilation System, version 9.0.2",
+    "pi": "1.8.0",
+    "codex": "codex-cli 0.173.0",
+    "claude": "2.1.335 (Claude Code)",
+    "subagents": "0.81.0"
+  },
+  "configurations": [
+    {
+      "id": "pi-astra",
+      "harness": "pi",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "subagents": true
+    },
+    {
+      "id": "pi-sol",
+      "harness": "pi",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "subagents": true
+    },
+    {
+      "id": "pi-luna",
+      "harness": "pi",
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "subagents": true
+    },
+    {
+      "id": "codex-astra",
+      "harness": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high"
+    },
+    {
+      "id": "codex-sol",
+      "harness": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high"
+    },
+    {
+      "id": "codex-luna",
+      "harness": "codex",
+      "model": "gpt-6-luna",
+      "effort": "high"
+    }
+  ],
+  "trials": 3,
+  "seed": 877515844,
+  "jobs": 5,
+  "protocol": "v2: full v2 specification; fresh agent sessions per phase; restored evaluator; randomized trial order; high effort; native subscription transports; Pi delegation explicitly permitted with parent model; credential-free containers + Unix-socket relay to host broker; no warmup; bounded paired-trial worker pool with per-phase execution-policy metadata",
+  "protocol_digest": "193576dd9e53f2497aac49174bf05e748b7656a41c67a9058d094e9825e3f197",
+  "execution_epochs": [
+    {
+      "jobs": 5,
+      "started_at": "2026-12-04T22:23:11Z",
+      "completed_phases_before": 0
+    }
+  ],
+  "billing_mode": "subscription",
+  "snapshot_status": "partial",
+  "completed_phases": 348,
+  "planned_phases": 540
+}
